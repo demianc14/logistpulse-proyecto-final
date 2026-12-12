@@ -54,6 +54,7 @@ paths:
       parameters:
         - {name: Idempotency-Key, in: header, required: true, schema: {type: string, minLength: 1, maxLength: 64}}
         - {name: X-Request-Id, in: header, required: false, schema: {type: string}}
+        - {name: X-Warehouse-Id, in: header, required: true, schema: {type: string}}
       requestBody:
         required: true
         content: {application/json: {schema: {$ref: '#/components/schemas/TripInput'}}}
