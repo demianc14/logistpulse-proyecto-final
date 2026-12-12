@@ -105,10 +105,11 @@ components:
         status: {type: string}
     TripInput:
       type: object
-      required: [robot, orders]
+      required: [robot, orders, warehouseId]
       additionalProperties: false
       properties:
         robot: {type: string, example: AMR-01}
+        warehouseId: {type: string}
         orders: {type: array, minItems: 1, maxItems: 12, uniqueItems: true, items: {type: string}}
     Trip:
       type: object
